@@ -1,0 +1,1 @@
+sqlalchemy, psycopg2, sycopg2-binary, pandas, matplotlib, numpy, seaborn, phik
